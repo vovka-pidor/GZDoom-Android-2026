@@ -31,7 +31,7 @@ jobs:
           ./build_native.sh
 
       - name: Build Debug APK
-        run: ./gradlew :doom:assembleDebug
+        run: ./gradlew :doom:assembleDebug -Dorg.gradle.java.home=$JAVA_HOME
 
       - name: Upload APK artifact
         uses: actions/upload-artifact@v4
